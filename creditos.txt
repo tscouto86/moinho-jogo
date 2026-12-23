@@ -1,11 +1,11 @@
-RPG do moinho - fase zero - creditos de recursos
+RPG do moinho - O Moinho Silencioso - creditos de recursos
 
 Esqueleto: Anatomy: BodyParts3D (c) The Database Center for Life Science, CC BY 4.0. Modified by open-anatomy-3d (https://github.com/MervinR07/open-anatomy-3d), CC BY 4.0. Reduzido, remontado e texturizado para este jogo.
 https://creativecommons.org/licenses/by/4.0/
 
 Movimentos: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.
 
-Corpo e pele do heroi: MakeHuman (CC0).
+Corpo e pele de Tiago e Halon: MakeHuman (CC0).
 Texturas: Poly Haven e ambientCG (CC0).
 Folhas de carvalho e freixo: ez-tree, Copyright (c) 2024 Daniel Greenheck, licenca MIT.
 Fonte Alegreya: Copyright 2011 The Alegreya Project Authors (https://github.com/huertatipografica/Alegreya), SIL Open Font License 1.1.
