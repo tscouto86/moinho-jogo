@@ -9,6 +9,37 @@ Corpo e pele de Tiago e Halon: MakeHuman (CC0).
 Texturas: Poly Haven e ambientCG (CC0).
 Folhas de carvalho e freixo: ez-tree, Copyright (c) 2024 Daniel Greenheck, licenca MIT.
 Fonte Alegreya: Copyright 2011 The Alegreya Project Authors (https://github.com/huertatipografica/Alegreya), SIL Open Font License 1.1.
+Musica: composicao original deste projeto, tocada com instrumentos da Versilian Community Sample Library (VCSL), Versilian Studios / Sam Gossner, CC0: https://github.com/sgossner/VCSL
+Sons: RPG Audio, Kenney (kenney.nl), CC0, e gravacoes CC0 do Freesound:
+- g2.wav, hammondman: https://freesound.org/people/hammondman/sounds/172682/
+- a2.wav, hammondman: https://freesound.org/people/hammondman/sounds/172683/
+- c3.wav, hammondman: https://freesound.org/people/hammondman/sounds/172684/
+- two large cobblestone blocks, jobel0092: https://freesound.org/people/jobel0092/sounds/268055/
+- Grunts.wav, AbuNijmeh: https://freesound.org/people/AbuNijmeh/sounds/319104/
+- Ambience INT water drip dropping cave grotto spooky (quinta da regaleira portugal).flac, corkob: https://freesound.org/people/corkob/sounds/392668/
+- Arrows Fly By.mp3, DigPro120: https://freesound.org/people/DigPro120/sounds/394004/
+- R26-28-Sword Whooshes.wav, craigsmith: https://freesound.org/people/craigsmith/sounds/481951/
+- R28-04-Sword Hits ans Slides.wav, craigsmith: https://freesound.org/people/craigsmith/sounds/481962/
+- Hiking Boot Footsteps on Stone, Fission9: https://freesound.org/people/Fission9/sounds/521590/
+- Breaking Bones, Sheyvan: https://freesound.org/people/Sheyvan/sounds/523250/
+- ARROW_WOOD_IMPACT_SINGLE_ARCHERY_01, JoeDinesSound: https://freesound.org/people/JoeDinesSound/sounds/534956/
+- Leather Creak / Stretching, IENBA: https://freesound.org/people/IENBA/sounds/536187/
+- Footsteps_Wood_Walk_Mono.wav, Nox_Sound: https://freesound.org/people/Nox_Sound/sounds/543685/
+- Footsteps - Exterior - various steps, stumble, stops, dirty, stony path, TILIADESIGN: https://freesound.org/people/TILIADESIGN/sounds/591534/
+- chest-sounds.WAV, famerij: https://freesound.org/people/famerij/sounds/609707/
+- Woodland Atmos 01 03-06-2022.wav, apintofmild: https://freesound.org/people/apintofmild/sounds/640187/
+- Oud_Body_Moving_Hits.wav, gokalp_gonen: https://freesound.org/people/gokalp_gonen/sounds/640582/
+- 20220622 - Watermill front-side of the wheel in the old city -  Salzburg Austria -  - Field-recording, peter1955: https://freesound.org/people/peter1955/sounds/641193/
+- Ambiance_Waterfall_Small_Close_Loop_02_Stereo, Nox_Sound: https://freesound.org/people/Nox_Sound/sounds/698306/
+- MECHRolr_Turning A Wooden Wheel 01_KVV_FREE, KVV_Audio: https://freesound.org/people/KVV_Audio/sounds/715478/
+- Creepy Low Breathing - Monster Growling, SamsCollegeAccount: https://freesound.org/people/SamsCollegeAccount/sounds/722982/
+- Bones, mollyshanonn: https://freesound.org/people/mollyshanonn/sounds/727231/
+- swords_effects, orcomarcio: https://freesound.org/people/orcomarcio/sounds/750514/
+- WEAPSwrd_Sword Blades Grinding_HvD_OwSFX, Hano_van_Dalen: https://freesound.org/people/Hano_van_Dalen/sounds/767323/
+- Light chains - Prison slavery, Vrymaa: https://freesound.org/people/Vrymaa/sounds/794214/
+- Arrow in something thin, Sadiquecat: https://freesound.org/people/Sadiquecat/sounds/802473/
+- Stone Slab Door Grinding - Heavy Rock Scrape (Mono), NahuelMartinez: https://freesound.org/people/NahuelMartinez/sounds/844329/
+- 26.07.17- Wind in Tree Leaves, Valerie-Vivegnis: https://freesound.org/people/Valerie-Vivegnis/sounds/865353/
 Three.js: Copyright (c) 2010-2025 three.js authors, licenca MIT.
 
 === Texto da licença MIT (ez-tree e Three.js) ===
