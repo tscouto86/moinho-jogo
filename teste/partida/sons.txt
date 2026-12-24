@@ -84,92 +84,95 @@ Golpes de espada, passos repetidos e ossos ficam de fora da lista.
 2:07  Halon: pancada especial com o alaúde
 2:15  Tiago é ferido
 2:16  — Halon: “Boa noite, plateia.”
-2:17  Halon: pancada especial com o alaúde
-2:19  — Halon: “Os morcegos viram alguma coisa lá embaixo.”
-2:20  ▶ O tema de Halon, ao longe, vindo do fundo
-2:20  ■ Tambores de luta: para
+2:16  Halon: pancada especial com o alaúde
+2:18  — Halon: “Os morcegos viram alguma coisa lá embaixo.”
+2:19  ▶ O tema de Halon, ao longe, vindo do fundo
+2:19  ■ Tambores de luta: para
 2:22  — Tiago: “O quê?”
 2:23  ■ O tema de Halon, ao longe, vindo do fundo: para
 2:23  ▶ Tambores de luta
-2:24  — Halon: “Não disseram. Voltaram depressa.”
+2:23  — Halon: “Não disseram. Voltaram depressa.”
 2:26  Halon: pancada especial com o alaúde
 2:35  — Halon: “A era do metal!”
-2:36  Halon: pancada especial com o alaúde
-2:38  Subida de nível: o tema se resolve na harpa
-2:40  Baú se abre
-2:40  ▶ O tema de Halon, ao longe, vindo do fundo
-2:40  ■ Tambores de luta: para
-2:42  Armadura ou amuleto equipado
+2:35  Halon: pancada especial com o alaúde
+2:37  Subida de nível: o tema se resolve na harpa
+2:39  Baú se abre
+2:39  ▶ O tema de Halon, ao longe, vindo do fundo
+2:39  ■ Tambores de luta: para
+2:41  Armadura ou amuleto equipado
 2:49  ■ O tema de Halon, ao longe, vindo do fundo: para
 2:49  ▶ Tambores de luta
 2:50  — Halon: “Boa noite, plateia.”
-2:51  Halon: pancada especial com o alaúde
-3:00  — Halon: “Mais alto!”
+2:50  Halon: pancada especial com o alaúde
+2:59  — Halon: “Mais alto!”
 3:00  Halon: pancada especial com o alaúde
-3:08  ▶ O tema de Halon, ao longe, vindo do fundo
-3:08  ■ Tambores de luta: para
-3:09  Baú se abre
+3:07  ▶ O tema de Halon, ao longe, vindo do fundo
+3:07  ■ Tambores de luta: para
+3:08  Baú se abre
 3:11  Armadura ou amuleto equipado
-3:13  — Tiago: “Alguém rezava aqui.”
-3:14  Baú se abre
+3:12  — Tiago: “Alguém rezava aqui.”
+3:13  Baú se abre
 3:15  — Halon: “Alguém ainda limpa o altar.”
-3:16  Espada equipada
-3:21  ■ O tema de Halon, ao longe, vindo do fundo: para
-3:21  ▶ Tambores de luta
-3:22  — Halon: “A era do metal!”
+3:15  Espada equipada
+3:20  ■ O tema de Halon, ao longe, vindo do fundo: para
+3:20  ▶ Tambores de luta
+3:21  — Halon: “A era do metal!”
 3:22  Halon: pancada especial com o alaúde
+3:23  Tiago é ferido
+3:26  Tiago é ferido
 3:31  Subida de nível: o tema se resolve na harpa
 3:32  — Halon: “Boa noite, plateia.”
 3:33  Halon: pancada especial com o alaúde
-3:35  — Tiago: “Você veio a pé até aqui?”
-3:36  ▶ O tema de Halon, ao longe, vindo do fundo
-3:36  ■ Tambores de luta: para
-3:37  Baú se abre
-3:37  — Halon: “É logo ali. Uns três dias.”
-3:40  Armadura ou amuleto equipado
-3:41  ■ O tema de Halon, ao longe, vindo do fundo: para
-3:41  — Tiago: “A sua música parou.”
-3:43  O Guardião acorda
-3:43  A grade se fecha
-3:43  Halon some em morcegos
-3:43  ■ Música do subterrâneo (flauta baixo): para
-3:43  ▶ Música do Guardião
-3:43  Guardião, aviso da investida: pedra raspando e rosnado
-3:44  — Halon: “Não era minha.”
-3:44  Guardião: impacto da investida
-3:46  Halon: pancada especial com o alaúde
-3:47  Guardião, aviso do golpe: a lâmina sobe
-3:48  Guardião: impacto do golpe
-3:50  Guardião, aviso do giro: rodopio que acelera
-3:51  Guardião: impacto do giro
-3:53  Guardião, aviso do golpe: a lâmina sobe
-3:54  Guardião: impacto do golpe
-3:55  — Halon: “A era do metal!”
-3:55  Halon: pancada especial com o alaúde
-3:56  Guardião, aviso do golpe: a lâmina sobe
-3:57  Guardião: impacto do golpe
-3:58  ▶ Segunda camada da música do Guardião
-3:58  Guardião, aviso do giro: rodopio que acelera
-4:00  Guardião: impacto do giro
-4:02  Guardião, aviso do golpe: a lâmina sobe
-4:03  Guardião: impacto do golpe
-4:04  Guardião, aviso do giro: rodopio que acelera
-4:06  Guardião: impacto do giro
-4:06  — Halon: “Boa noite, plateia.”
-4:07  Halon: pancada especial com o alaúde
-4:07  Guardião, aviso do golpe: a lâmina sobe
-4:08  Guardião: impacto do golpe
-4:10  Guardião, aviso do giro: rodopio que acelera
-4:11  Guardião: impacto do giro
-4:12  O Guardião cai
-4:12  ■ Música do Guardião: para
-4:12  ■ Segunda camada da música do Guardião: para
-4:14  Espada equipada
-4:14  — Halon: “Está na pedra: “O terceiro sino ainda não tocou.””
-4:17  Alçapão
-4:17  — Região: Estrada do moinho
-4:17  ■ Ambiente: goteiras e ar da pedra: para
-4:17  ▶ Ambiente: pássaros e vento
-4:17  ▶ Ambiente: riacho
-4:17  ▶ Ambiente: roda-d’água
-4:20  — Fim: O moinho silenciou
+3:35  — Halon: “As meninas pediram uma pedra de cada lugar.”
+3:37  ▶ O tema de Halon, ao longe, vindo do fundo
+3:37  ■ Tambores de luta: para
+3:38  — Tiago: “Quantas já tem?”
+3:39  Baú se abre
+3:40  — Halon: “Trinta. Com esta, trinta e uma.”
+3:41  Armadura ou amuleto equipado
+3:43  ■ O tema de Halon, ao longe, vindo do fundo: para
+3:43  — Tiago: “A sua música parou.”
+3:44  O Guardião acorda
+3:44  A grade se fecha
+3:44  Halon some em morcegos
+3:44  ■ Música do subterrâneo (flauta baixo): para
+3:44  ▶ Música do Guardião
+3:45  Guardião, aviso da investida: pedra raspando e rosnado
+3:46  Guardião: impacto da investida
+3:46  — Halon: “Não era minha.”
+3:47  Halon: pancada especial com o alaúde
+3:48  Guardião, aviso do golpe: a lâmina sobe
+3:49  Guardião: impacto do golpe
+3:51  Guardião, aviso do giro: rodopio que acelera
+3:52  Guardião: impacto do giro
+3:54  Guardião, aviso do golpe: a lâmina sobe
+3:55  Guardião: impacto do golpe
+3:56  — Halon: “A era do metal!”
+3:57  Halon: pancada especial com o alaúde
+3:57  Guardião, aviso do golpe: a lâmina sobe
+3:58  Guardião: impacto do golpe
+3:59  ▶ Segunda camada da música do Guardião
+4:00  Guardião, aviso do giro: rodopio que acelera
+4:01  Guardião: impacto do giro
+4:03  Guardião, aviso do golpe: a lâmina sobe
+4:04  Guardião: impacto do golpe
+4:06  Guardião, aviso do giro: rodopio que acelera
+4:07  Guardião: impacto do giro
+4:07  — Halon: “Boa noite, plateia.”
+4:08  Halon: pancada especial com o alaúde
+4:09  Guardião, aviso do golpe: a lâmina sobe
+4:10  Guardião: impacto do golpe
+4:11  Guardião, aviso do giro: rodopio que acelera
+4:13  Guardião: impacto do giro
+4:13  O Guardião cai
+4:13  ■ Música do Guardião: para
+4:13  ■ Segunda camada da música do Guardião: para
+4:15  — Halon: “Está na pedra: “O terceiro sino ainda não tocou.””
+4:15  Espada equipada
+4:18  Alçapão
+4:18  — Região: Estrada do moinho
+4:18  ■ Ambiente: goteiras e ar da pedra: para
+4:18  ▶ Ambiente: pássaros e vento
+4:18  ▶ Ambiente: riacho
+4:18  ▶ Ambiente: roda-d’água
+4:21  — Fim: O moinho silenciou
