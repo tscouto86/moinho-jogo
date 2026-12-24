@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#14120e" />
+    <meta name="robots" content="noindex" />
+    <title>RPG do moinho: O Moinho Silencioso</title>
+    <link rel="icon" href="data:," />
+    <script type="module" crossorigin src="./assets/index-Wvw1R7xT.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Dqv4g0jy.css">
+  </head>
+  <body>
+    <main id="jogo">
+      <canvas id="tela" aria-label="O Moinho Silencioso"></canvas>
+      <div id="toque"></div>
+      <div class="hud" hidden>
+        <div class="vida">
+          <span class="rosto"
+            ><img src="./texturas/retrato.webp" alt="" width="62" height="62" /><em
+              class="nivel"
+              aria-label="Nível"
+              >1</em
+            ></span
+          >
+          <div class="barras">
+            <div class="barra"><i class="atraso"></i><i class="cheio"></i><b></b></div>
+            <div class="xp"><i></i></div>
+          </div>
+        </div>
+        <p class="objetivo"><span></span></p>
+        <button class="bolsa" aria-label="Equipamento">
+          <svg
+            viewBox="0 0 32 32"
+            width="28"
+            height="28"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linejoin="round"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <path d="M7 12h18l2 13a3 3 0 0 1-3 3H8a3 3 0 0 1-3-3z" />
+            <path d="M11 12V9a5 5 0 0 1 10 0v3M12 18h8" /></svg
+          ><i hidden></i>
+        </button>
+        <div class="chefe" hidden>
+          <span></span>
+          <div><i class="atraso"></i><i class="cheio"></i></div>
+        </div>
+        <p class="dica">Arraste para andar</p>
+        <p class="ajuda some"></p>
+        <p class="lugar" aria-live="polite"></p>
+        <p class="fala" hidden aria-live="polite"><b></b><span></span></p>
+        <div class="achado" hidden></div>
+      </div>
+      <div class="dano"></div>
+      <section class="painel" hidden aria-label="Equipamento"></section>
+      <section class="carta" hidden>
+        <img
+          src="./texturas/carta.svg"
+          alt="Carta antiga com uma coruja de galhos na cabeça: Coruja-carvalho"
+          width="300"
+          height="420"
+        />
+        <p>Tiago guarda a carta com cuidado, longe da chuva.</p>
+        <button>Guardar</button>
+      </section>
+      <section class="fim" hidden aria-live="polite">
+        <h1></h1>
+        <p></p>
+        <button class="de-novo"></button><button class="outra"></button
+        ><a href="./creditos.txt" target="_blank" rel="noopener">Créditos</a>
+      </section>
+      <div class="veu"></div>
+      <section class="carga">
+        <h1>O Moinho Silencioso</h1>
+        <div class="trilho"><i></i></div>
+        <p></p>
+      </section>
+      <pre class="medidas" hidden></pre>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 420">
+<!-- Coruja-carvalho: criatura original do RPG do moinho, desenhada à mão em código -->
+<defs><radialGradient id="p" cx=".5" cy=".42" r=".8"><stop offset="0" stop-color="#e9d9b0"/><stop offset=".7" stop-color="#d6bf8d"/><stop offset="1" stop-color="#a98a57"/></radialGradient><linearGradient id="c" x2="0" y2="1"><stop offset="0" stop-color="#6f8a86"/><stop offset=".62" stop-color="#c9b67d"/><stop offset="1" stop-color="#7b7a45"/></linearGradient></defs>
+<rect width="300" height="420" rx="13" fill="url(#p)"/><path d="M0 40l9 14-9 20zM300 330l-13 9 13 22zM84 420l14-10 21 10z" fill="#8d6f42" opacity=".5"/>
+<rect x="17" y="17" width="266" height="386" rx="6" fill="none" stroke="#5a3d22" stroke-width="3"/><rect x="24" y="24" width="252" height="300" rx="3" fill="url(#c)" stroke="#5a3d22" stroke-width="1.6"/>
+<circle cx="204" cy="82" r="24" fill="#efe2b4"/><circle cx="213" cy="77" r="21" fill="#89a09a"/>
+<path d="M24 246q36-34 70-12t74-10 108 16v84H24z" fill="#5f6b3d"/><path d="M24 272q60-24 122-4t130-6v62H24z" fill="#46522f"/>
+<g fill="none" stroke="#3c2716" stroke-linecap="round"><path d="M128 118C116 98 98 96 92 74M112 96C100 94 88 98 78 92M98 82c2-12-2-20 2-30M172 118c12-20 30-22 36-44M188 96c12-2 24 2 34-4M202 82c-2-12 2-20-2-30" stroke-width="7"/><path d="M92 74l-12-14M78 92l-13 4M208 74l12-14M222 92l13 4M100 52l-9-9M200 52l9-9" stroke-width="4"/></g>
+<g fill="#7d9142" stroke="#37451f" stroke-width="1.3"><path d="M80 60q-15-3-13-16 14 1 13 16zM65 96q-15 3-17-9 13-5 17 9zM220 60q15-3 13-16-14 1-13 16zM235 96q15 3 17-9-13-5-17 9zM91 43q-6-13 5-19 8 10-5 19zM209 43q6-13-5-19-8 10 5 19zM112 94q-3-14 8-16 5 12-8 16zM188 94q3-14-8-16-5 12 8 16z"/></g>
+<path d="M150 104c48 0 66 34 64 86-2 58-24 98-64 98s-62-40-64-98c-2-52 16-86 64-86z" fill="#7a5632" stroke="#38230f" stroke-width="3"/>
+<path d="M92 176c-22 34-20 78 8 104 12-34 10-70-2-104zM208 176c22 34 20 78-8 104-12-34-10-70 2-104z" fill="#593b1f" stroke="#38230f" stroke-width="2.4"/>
+<path d="M150 178c30 0 42 22 38 56-4 32-18 48-38 48s-34-16-38-48c-4-34 8-56 38-56z" fill="#c3a066"/>
+<g fill="none" stroke="#7a5632" stroke-width="2.6"><path d="M124 208q7 9 13 0 7 9 13 0 7 9 13 0 7 9 13 0M121 226q7 9 14 0 8 9 15 0 7 9 15 0 7 9 14 0M124 244q7 9 13 0 7 9 13 0 7 9 13 0 7 9 13 0M132 262q9 9 18 0 9 9 18 0"/><path d="M99 206l-4 34M106 216l-3 40M201 206l4 34M194 216l3 40" stroke="#38230f" stroke-width="1.8"/></g>
+<path d="M150 118c-34-6-52 10-50 34 2 22 26 32 50 14 24 18 48 8 50-14 2-24-16-40-50-34z" fill="#dcc48c" stroke="#38230f" stroke-width="2.2"/>
+<circle cx="125" cy="146" r="17" fill="#f3b73c" stroke="#38230f" stroke-width="2.6"/><circle cx="175" cy="146" r="17" fill="#f3b73c" stroke="#38230f" stroke-width="2.6"/><circle cx="126" cy="147" r="8" fill="#1c120a"/><circle cx="174" cy="147" r="8" fill="#1c120a"/><circle cx="129" cy="143" r="2.6" fill="#fff6dc"/><circle cx="177" cy="143" r="2.6" fill="#fff6dc"/>
+<path d="M150 154l8 11-8 15-8-15z" fill="#3b2a1a"/><path d="M126 286l-6 15M133 288l-1 15M167 288l1 15M174 286l6 15" stroke="#38230f" stroke-width="5" stroke-linecap="round"/><path d="M62 304q88-15 176 2" stroke="#3c2716" stroke-width="13" fill="none" stroke-linecap="round"/>
+<rect x="38" y="336" width="224" height="52" rx="4" fill="#efe1b8" stroke="#5a3d22" stroke-width="1.8"/><text x="150" y="360" text-anchor="middle" font-family="Georgia,serif" font-size="20" font-weight="700" fill="#3b2412">Coruja-carvalho</text><text x="150" y="379" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="13" fill="#5a3d22">Só dorme quando a mata acorda.</text>
+</svg>
