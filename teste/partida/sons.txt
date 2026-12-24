@@ -175,4 +175,6 @@ Golpes de espada, passos repetidos e ossos ficam de fora da lista.
 4:18  ▶ Ambiente: pássaros e vento
 4:18  ▶ Ambiente: riacho
 4:18  ▶ Ambiente: roda-d’água
-4:21  — Fim: O moinho silenciou
+4:20  — Tiago: “E os outros dois?”
+4:22  — Halon: “Esse é o problema.”
+4:27  — Fim: O moinho silenciou
