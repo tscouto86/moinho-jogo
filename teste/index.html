@@ -10,8 +10,8 @@
     <meta name="robots" content="noindex" />
     <title>RPG do moinho: O Moinho Silencioso</title>
     <link rel="icon" href="data:," />
-    <script type="module" crossorigin src="./assets/index-BjKup4f3.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DxuOekiv.css">
+    <script type="module" crossorigin src="./assets/index-bpbyb6qx.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BhAdd3kY.css">
   </head>
   <body>
     <main id="jogo">
@@ -40,7 +40,7 @@
           </div>
         </div>
         <p class="objetivo"><span></span></p>
-        <button class="bolsa" aria-label="Equipamento">
+        <button class="bolsa" aria-label="Inventário">
           <svg
             viewBox="0 0 32 32"
             width="28"
@@ -56,6 +56,20 @@
             <path d="M11 12V9a5 5 0 0 1 10 0v3M12 18h8" /></svg
           ><i hidden></i>
         </button>
+        <button class="menu" aria-label="Menu">
+          <svg
+            viewBox="0 0 32 32"
+            width="22"
+            height="22"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.6"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <path d="M6 9h20M6 16h20M6 23h20" />
+          </svg>
+        </button>
         <div class="chefe" hidden>
           <span></span>
           <div><i class="atraso"></i><i class="cheio"></i></div>
@@ -67,7 +81,8 @@
         <div class="achado" hidden></div>
       </div>
       <div class="dano"></div>
-      <section class="painel" hidden aria-label="Equipamento"></section>
+      <section class="painel inventario" hidden aria-label="Inventário"></section>
+      <section class="painel ajustes" hidden aria-label="Menu"></section>
       <section class="carta" hidden>
         <img
           src="./texturas/carta.svg"
