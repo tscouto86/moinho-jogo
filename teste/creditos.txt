@@ -5,7 +5,7 @@ https://creativecommons.org/licenses/by/4.0/
 
 Movimentos: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.
 
-Corpo e pele de Tiago, Halon, moleiro e Afogado: MakeHuman (CC0).
+Corpo e pele de Tiago, Halon, moleiro, Afogado, Joaquim, Donana, Seu Joao e o homem da cerca: MakeHuman (CC0).
 Texturas: Poly Haven e ambientCG (CC0).
 Folhas de carvalho e freixo: ez-tree, Copyright (c) 2024 Daniel Greenheck, licenca MIT.
 Fonte Alegreya: Copyright 2011 The Alegreya Project Authors (https://github.com/huertatipografica/Alegreya), SIL Open Font License 1.1.
@@ -45,6 +45,14 @@ Sons: RPG Audio, Kenney (kenney.nl), CC0, e gravacoes CC0 do Freesound:
 - Arrow in something thin, Sadiquecat: https://freesound.org/people/Sadiquecat/sounds/802473/
 - Stone Slab Door Grinding - Heavy Rock Scrape (Mono), NahuelMartinez: https://freesound.org/people/NahuelMartinez/sounds/844329/
 - 26.07.17- Wind in Tree Leaves, Valerie-Vivegnis: https://freesound.org/people/Valerie-Vivegnis/sounds/865353/
+- Soccer Kick.wav, musita182: https://freesound.org/people/musita182/sounds/261267/
+- Soccer Ball Kick, bittermelonheart: https://freesound.org/people/bittermelonheart/sounds/555042/
+- Glove Catch 12 FF003.aif, martinimeniscus: https://freesound.org/people/martinimeniscus/sounds/164536/
+- Little Dog Barking.wav, johnnydekk: https://freesound.org/people/johnnydekk/sounds/615307/
+- Boy or Young Child Laughing, OBXJohn: https://freesound.org/people/OBXJohn/sounds/365632/
+- JM_TOOLS_Hammer 01 - Nail in Wood - In a Room.wav, Julien_Matthey: https://freesound.org/people/Julien_Matthey/sounds/118341/
+- Planks Clattering, Fission9: https://freesound.org/people/Fission9/sounds/478238/
+- PageRustle, Tomoyo Ichijouji: https://freesound.org/people/Tomoyo%20Ichijouji/sounds/211246/
 Three.js: Copyright (c) 2010-2025 three.js authors, licenca MIT.
 
 === Texto da licença MIT (ez-tree e Three.js) ===
